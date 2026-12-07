@@ -32,7 +32,7 @@ Some of it ships, some of it doesn't, and most of it is written with AI help, wh
 <br>
 <sub>lights on right now: what I touched last, one lit window per commit in the past 30 days</sub>
 <br>
-<sub><a href="https://github.com/Fuheshka/game-anthology">game-anthology</a> &nbsp;·&nbsp; <a href="https://github.com/Fuheshka/centrinvest-profession-game">centrinvest-profession-game</a> &nbsp;·&nbsp; <a href="https://github.com/Fuheshka/Bad-Bunny-Day">Bad-Bunny-Day</a> &nbsp;·&nbsp; <a href="https://github.com/Fuheshka/anixart-export">anixart-export</a></sub>
+<sub><a href="https://github.com/Fuheshka/game-anthology">game-anthology</a> &nbsp;·&nbsp; <a href="https://github.com/Fuheshka/centrinvest-profession-game">centrinvest-profession-game</a> &nbsp;·&nbsp; <a href="https://github.com/Fuheshka/CODEBREAKER-Infection-Protocol">CODEBREAKER-Infection-Protocol</a> &nbsp;·&nbsp; <a href="https://github.com/Fuheshka/Bad-Bunny-Day">Bad-Bunny-Day</a></sub>
 <!-- lights:end -->
 
 </div>
